@@ -13,7 +13,9 @@ The example below inserts a text and a graphic from an `.eps` file.
 
 # Functionality
 The code has at the moment hard coded what should be added on each layer. Therefore the layer "Mark1" Gets the specified text: "In Red" and the external .eps drawing is inserted in front of the text.
+
 The line indicator on a mark "Mark1" layer in the pdf, should be placed beneath the graphics, or be colored in the same color so it is not seen above the desired graphics.
+
 The added text/graphic that will be placed goes on top of everything else so no special care needed here.
 
 ## String injection
