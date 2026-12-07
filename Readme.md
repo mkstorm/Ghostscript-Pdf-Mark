@@ -62,9 +62,13 @@ if 135 > result_degree > 45:
 
 # Post script code
 The post script codes defines a a function or procedure for each direction for both the insertion of a mark and a string.
+
 **The `/mark`** procedure takes four arguments off the stack (x, y, string, and direct), places an external Encapsulated PostScript file (mark.eps), and rotates it depending on the direction specified.
+
 **The `/center`** procedure takes the exact same four arguments (x, y, string, direct) and draws text offset by 25 points in the specified direction, oriented to match the graphic placed by /mark.
+
 **The `/EndPage`** section is where python via Ghostscript inserts the calls to the above procedures, giving string variables and coordinates.
+
 Ghostscript is the interpreter used to actually output a pdf with the info from our python script.
 
 # Examples in and output
